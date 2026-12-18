@@ -1,16 +1,14 @@
-## Hi there 👋
+# Good morning, I'm PixelZavala
 
-<!--
-**PixelZavala/PixelZavala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data scientist · Python & pandas
 
-Here are some ideas to get you started:
+> Howdy. Freelance developer, Kotlin enjoyer. Speaks Danish. Building with JavaScript & React.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a data scientist. I break things, then fix them. Based in Raleigh.
+
+**What are you interested in?**
+Mostly testing, APIs and type systems.
+
+**What do you work with?**
+Go & Docker, Swift, Zig, Perl, HTML & CSS.
